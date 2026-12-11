@@ -1,0 +1,35 @@
+{
+  "original_sha256": "012b09ede0c8dedea98504b503eb380ee6636b9e267394628ccf2646135d433a",
+  "original_bytes": 4621940,
+  "project_html_bytes": 2280,
+  "css_bytes": 6156,
+  "js_bytes": 16319,
+  "audio_files": [
+    {
+      "name": "audio-1.mp3",
+      "bytes": 1656693,
+      "sha256": "5a0adec0a7fc6562ebd816acbbef89fe71c8dd61ceb0fde1d886d5b6729f8d2e",
+      "starts_with_id3": true
+    },
+    {
+      "name": "audio-2.mp3",
+      "bytes": 1791261,
+      "sha256": "56f1c7d875fbe05b8bd7d1137077cb596c0b63b6f3998a96297915f11528dcd4",
+      "starts_with_id3": true
+    }
+  ],
+  "remaining_inline_data_audio": 0,
+  "remaining_style_tags": 0,
+  "remaining_inline_script_blocks": 0,
+  "style_link_present": true,
+  "script_link_present": true,
+  "all_expected_files_exist": true,
+  "zip_bytes": 3431350,
+  "css_extracted_match": true,
+  "js_extracted_match": true,
+  "inline_style_attributes_remaining": 0,
+  "audio_path_references": [
+    "assets/audio/audio-1.mp3",
+    "assets/audio/audio-2.mp3"
+  ]
+}
